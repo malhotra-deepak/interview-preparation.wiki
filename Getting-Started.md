@@ -1,0 +1,1 @@
+This is Getting Started page that explains the basic details about this repository.
